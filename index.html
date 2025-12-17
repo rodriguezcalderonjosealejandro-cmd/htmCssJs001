@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primera pagina completa</title>
+
+    <!--Enlace de CSS-->
+    <link rel="stylesheet" href="styles.css">
+
+    <!--Meta información-->
+    <meta name="description" content="Página de practica HTML con todas las etiquetas.">
+</head>
+
+<body>
+    <!--Encabezado principal-->
+    <header>
+        <h1>Bienvenidos a mi Pagina Web</h1>
+        <nav>
+            <ul>
+                <li> <a href="#seccion1">Nombre</a> </li>
+                <li> <a href="#seccion2">Galería</a> </li>
+                <li> <a href="#seccion3">Contacto</a> </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!--Contenido Principal-->
+    <main>
+        
+        <!--Sección con texto-->
+        <section id="#seccion1">
+            <h2>Sobre esta pagina</h2>
+            <p>Esta es una pagina creada para practicar todas las etiquetas esenciales de HTML.</p>
+
+            <article>
+                <h3>Es un articulo de ejemplo</h3>
+                <p>
+                    HTML permite estructurar la información de forma clara. Aquí usamos la etiqueta
+                    <strong>&lt;article&gt;</strong>
+                </p>
+            </article>
+
+            <aside>
+                <h4>
+                    <h4>Dato Curioso</h4>
+                    <p>HTML fue creado por Tim Berners-Lee en 1991</p>
+                </h4>
+            </aside>
+        </section>
+
+        <!--Sección de etiquetas multimedia-->
+        <section id="seccion2">
+            <h2>Galeria Multimedia</h2>
+
+            <figure>
+                <img src="images/dt175.jpg" alt="Imagen de HTML CSS Y Java Script">
+                <figcaption>Ejemplo de imagen con figcaption.</figcaption>
+            </figure>
+
+            <h3>Audio</h3>
+            <audio controls>
+                <source src="" type="">
+            </audio>
+        </section>
+
+        <h3>Video</h3>
+        <audio controls width="400">
+            <source src="" type="">
+        </audio>
+
+        <!--Formularios-->
+        <section id="seccion3">
+            <h2>Formulario de contacto</h2>
+
+            <form action="#" method="POST">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="correo">Correo:</label>
+                <input type="email" id="correo" name="correo">
+
+                <label for="edad">Edad:</label>
+                <input type="number" id="edad" name="edad" min="1">
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea name="mensaje id="mensaje"></textarea>
+
+                <label for="opcion">Selecciona una opción:</label>
+                <select name="opcion" id="opcion">
+                    <option value="html">Aprender HTML</option>
+                    <option value="css">Aprender CSS</option>
+                    <option value="js">Aprender JS"</option>
+                </select>
+                
+                <label>Genero:</label>
+                <input type="radio" name="genero" value="M"> Masculino
+                <input type="radio" name="genero" value="F"> Femenino
+
+                <label>Intereses:</label>
+                <input type="checkbox" name="intereses" value="web"> Desarrollo Web
+                <input type="checkbox" name="intereses" value="ia"> Inteligencia Artificial
+
+                <button type="submit">Enviar</button>
+                <button type="reset">Restablecer</button>
+            </form>
+        </section>
+
+        <!--Tabla-->
+        <section>
+            <h2>Tabla de Ejemplo</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Curso</th>
+                        <th>Clasificación</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Juan</td>
+                        <td>HTML</td>
+                        <td>90</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Resultados del Curso</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+    </main>
+
+    <!--Pie de pagina-->
+    <footer>
+        <p>Todos los derechos reservador &copy; 2025</p>
+    </footer>
+</body>
+
+</html>
